@@ -1,0 +1,178 @@
+.container{
+    background-color: rgb(230, 237, 232);
+    margin: 0%;
+    height: 100vh;
+    width: 100vw;
+    position: relative;
+    display: grid;
+    justify-content: start;
+    align-items: flex-start;
+}
+.ball{
+    background: rgb(223, 228, 225);
+    position: absolute;
+    width:75px;
+    height:75px;
+    border-radius: 50%;
+    box-shadow:  inset -2px 2px 0px 0px #ffffff, 19px 17px 12px 1px #d0cdcd;
+    /* animation:bounce 3s ease-in infinite;  */
+     animation: bounce 10s ease-in-out infinite;
+}
+.platform{
+position: relative;
+}
+.platform1{
+    position: absolute;
+    background: rgb(223, 228, 225);
+    margin-top: 70px;
+    width:150px;
+    height:50px;
+    border-radius: 5%;
+    box-shadow:  inset -2px 2px 0px 0px #ffffff, 19px 17px 12px 1px #d0cdcd;
+     animation: move 10s ease-in-out infinite;
+
+}
+.platform2{
+    position: absolute;
+     background: rgb(223, 228, 225);
+     margin-top: 70px;
+    width:150px;
+    height:50px;
+    border-radius: 5%;
+    box-shadow:  inset -2px 2px 0px 0px #ffffff, 19px 17px 12px 1px #d0cdcd;
+    animation: moving 10s ease-in-out infinite;
+}
+@keyframes rotateDiv{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+ /* .ball:hover{
+box-shadow:  inset 2px 1px 4px 2px #ffffff, 2px 2px 12px 1px #d0cdcd;
+}  */
+  
+  @keyframes move{
+
+    0%{
+            transform: translateX(40px) translateY(250px);
+        }
+    5%{
+        transform: translateX(40px) translateY(300px);
+    }
+   
+    25%{
+        transform: translateX(360px) translateY(400px);
+    }
+   
+    45%{
+        transform: translateX(650px) translateY(550px);
+    }
+    
+    65%{
+        transform: translateX(700px) translateY(650px);
+    }
+    
+    85%{
+        transform: translateX(730px) translateY(700px);
+    }
+    100%{
+        transform: translateX(1000px) translateY(900px);
+    }
+    
+  }
+  @keyframes moving{
+    0%{
+            transform: translateX(40px) translateY(300px);
+        }
+    5%{
+         transform: translateX(360px) translateY(350px);
+    }
+   
+    25%{
+        transform: translateX(360px) translateY(400px);
+    }
+   
+    45%{
+        transform: translateX(600px) translateY(500px);
+    }
+    
+    65%{
+        transform: translateX(700px) translateY(600px);
+    }
+    
+    85%{
+        transform: translateX(730px) translateY(750px);
+    }
+     100%{
+        transform: translateX(1000px) translateY(900px);
+    }
+
+  }
+  @keyframes bounce{
+    0%{
+        transform: translateX(0px) translateY(0px);
+    }
+    5%{
+        transform: translateX(40px) translateY(300px);
+    }
+    10%{
+        transform: translateX(100px) translateY(100px);
+    }
+    15%{
+        transform: translateX(200px) translateY(350px);
+    }
+    20%{
+        transform: translateX(280px) translateY(120px);
+    }
+    25%{
+        transform: translateX(360px) translateY(400px);
+    }
+    30%{
+        transform: translateX(430px) translateY(160px);
+    }
+    35%{
+        transform: translateX(500px) translateY(450px);
+    }
+    40%{
+        transform: translateX(550px) translateY(220px);
+    }
+    45%{
+        transform: translateX(600px) translateY(500px);
+    }
+    50%{
+        transform: translateX(630px) translateY(240px);
+    }
+    55%{
+        transform: translateX(660px) translateY(550px);
+    }
+    60%{
+        transform: translateX(680px) translateY(250px);
+    }
+    65%{
+        transform: translateX(700px) translateY(600px);
+    }
+    70%{
+        transform: translateX(710px) translateY(260px);
+    }
+    75%{
+        transform: translateX(720px) translateY(650px);
+    }
+    80%{
+        transform: translateX(725px) translateY(270px);
+    }
+    85%{
+        transform: translateX(730px) translateY(700px);
+    }
+    90%{
+        transform: translateX(733px) translateY(280px);
+    }
+    95%{
+        transform: translateX(734px) translateY(750px);
+    }
+    100%{
+        transform: translateX(1000px) translateY(900px);
+    }
+  }
